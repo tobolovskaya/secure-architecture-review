@@ -1,2 +1,2 @@
-checkov==3.4.15
+checkov==3.4.20
 bandit==1.9.4
